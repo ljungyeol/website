@@ -8,12 +8,20 @@
 </head>
 <body>
     <div class="container">
-        <div class="emoji">🐻</div>
-        <h1>Will you be my Valentine?</h1>
+        <!-- 영상으로 교체 -->
+        <div class="video-container">
+            <video id="mainVideo" autoplay loop muted playsinline>
+                <source src="assets/video/mainVideo.mp4" type="video/mp4">
+                <!-- 영상이 로드되지 않을 경우 대체 이모지 -->
+                <div class="emoji-fallback">🐻</div>
+            </video>
+        </div>
+        
+        <h1>Jeongsun Will you be my Valentine?</h1>
         
         <div class="buttons-container">
             <button id="yesBtn" class="btn yes-btn">Yes</button>
-            <button id="noBtn" class="btn no-btn">No</button>
+            <button id="noBtn" class="no-btn">No</button>
         </div>
         
         <p class="hint">"No" seems a bit shy 💝</p>
@@ -22,7 +30,13 @@
     <!-- 성공 메시지 -->
     <div id="successMessage" class="success-message hidden">
         <div class="success-content">
-            <div class="heart">💕</div>
+           <div class="success-video-container">
+                <video id="successVideo" autoplay loop muted playsinline>
+                    <source src="assets/video/success-video.mp4" type="video/mp4">
+                    <!-- 영상이 로드되지 않을 경우 대체 하트 -->
+                    <div class="heart">💕</div>
+                </video>
+            </div> 
             <h2>Yay! I'm so happy! 🎉</h2>
             <p>You made my day! ❤️</p>
         </div>
